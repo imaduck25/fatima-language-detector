@@ -1,5 +1,13 @@
-def language(x):
-    print("do smth")
+def lang(x):
+   for char in x:
+      print(char)
 
-english=language
-french=language
+def lang(x):
+   for char in x:
+      if ["t,T" in str] > ["s,S" in str]:
+         print("english")
+      if ["t,T" in str] < ["s,s" in str]:
+         print("french")
+      if ["t,T" in str] == ["s,S"in str]:
+         print("french")
+lang("the fat cat SAT ON TJHE MAT")
