@@ -1,13 +1,14 @@
+input("detetrmine f or e ")
+lang=input
 def lang(x):
+   s = 0
+   t = 0
    for char in x:
-      print(char)
-
-def lang(x):
-   for char in x:
-      if int("t,T") in str > int("s,S") in str:
-         print("english")
-      if "t,T" in str < "s,s" in str:
-         print("french")
-      if "t,T" in str == "s,S"in str:
-         print("french")
-lang("the fat cat SAT ON TJHE MAT")
+      if char == "s" or char == "S":
+         s+=1
+      elif char == "s" or char == "T":
+         t+=1
+   if s > t:
+      print("englishh")
+   else:
+      print("frenchh")
