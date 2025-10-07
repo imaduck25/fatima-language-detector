@@ -1,5 +1,6 @@
-input("detetrmine f or e ")
-lang=input
+""" input("detetrmine f or e ")
+lang = input
+print(input) """
 def lang(x):
    s = 0
    t = 0
@@ -8,7 +9,8 @@ def lang(x):
          s+=1
       elif char == "s" or char == "T":
          t+=1
-   if s > t:
-      print("englishh")
-   else:
-      print("frenchh")
+      if s > t:
+       print("e")
+      else:
+         print("f")
+lang("i am very smart, okay...? >:3")
