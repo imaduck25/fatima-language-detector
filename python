@@ -4,10 +4,10 @@ def lang(x):
 
 def lang(x):
    for char in x:
-      if ["t,T" in str] > ["s,S" in str]:
+      if int("t,T") in str > int("s,S") in str:
          print("english")
-      if ["t,T" in str] < ["s,s" in str]:
+      if "t,T" in str < "s,s" in str:
          print("french")
-      if ["t,T" in str] == ["s,S"in str]:
+      if "t,T" in str == "s,S"in str:
          print("french")
 lang("the fat cat SAT ON TJHE MAT")
