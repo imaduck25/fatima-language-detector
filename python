@@ -1,4 +1,4 @@
-""" def lang(x):
+def lang(x):
     s = 0
     t = 0
     for char in x:
@@ -10,14 +10,13 @@
                 print("e")
             else:
                 print("f")
-lang("my knowledge trancends beyond the confinements of this multiverse") """
+lang("my knowledge trancends beyond the confinements of this multiverse")
 
-def space(y, z):
-    for char in (y, z):
-        if char == "y":
-            y += 1
-            print(".")
-        elif char == "z":
-            z += 2
-            print("C")
-space("my knowledge trancends beyond the confinements of this multiverse")
+def spaces(n,y,t):
+    occupied = 0
+    for i in range(n):
+        if y[i] == "C" and t[i] == "C":
+            occupied += 1
+    return(occupied)
+
+print(spaces[11, "CCC.CC.C.C", ".CCC.CC.C.C"])
