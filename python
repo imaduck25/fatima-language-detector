@@ -1,16 +1,23 @@
-""" input("detetrmine f or e ")
-lang = input
-print(input) """
-def lang(x):
-   s = 0
-   t = 0
-   for char in x:
-      if char == "s" or char == "S":
-         s+=1
-      elif char == "s" or char == "T":
-         t+=1
-      if s > t:
-       print("e")
-      else:
-         print("f")
-lang("i am very smart, okay...? >:3")
+""" def lang(x):
+    s = 0
+    t = 0
+    for char in x:
+        if char == "s" or char == "S":
+            s += 1
+        elif char == "t" or char == "T":
+            t += 1
+            if s > t:
+                print("e")
+            else:
+                print("f")
+lang("my knowledge trancends beyond the confinements of this multiverse") """
+
+def space(y, z):
+    for char in (y, z):
+        if char == "y":
+            y += 1
+            print(".")
+        elif char == "z":
+            z += 2
+            print("C")
+space("my knowledge trancends beyond the confinements of this multiverse")
